@@ -1,4 +1,5 @@
-# csharp-deep-dive-lab
+# CSharp-Lab
+
 A personal learning repository containing hands-on labs, code samples, and small projects covering advanced C# topics.
 
 ## Topics
