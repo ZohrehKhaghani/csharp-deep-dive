@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/CSharpLab/.github
+/CSharpLab/.vs/CSharpLab
+/CSharpLab/01_AsyncAwaitLab/obj
