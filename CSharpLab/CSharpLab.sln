@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AsyncAwaitLab", "AsyncAwait
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GenericsLab", "GenericsLab\GenericsLab.csproj", "{2C43C040-925D-4D4E-9B58-1EB5681A528C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassTypesLab", "ClassTypes\ClassTypesLab.csproj", "{AD8FBF02-DE59-4D32-B569-1DA9E91C0EEE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{2C43C040-925D-4D4E-9B58-1EB5681A528C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2C43C040-925D-4D4E-9B58-1EB5681A528C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2C43C040-925D-4D4E-9B58-1EB5681A528C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AD8FBF02-DE59-4D32-B569-1DA9E91C0EEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD8FBF02-DE59-4D32-B569-1DA9E91C0EEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD8FBF02-DE59-4D32-B569-1DA9E91C0EEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD8FBF02-DE59-4D32-B569-1DA9E91C0EEE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
